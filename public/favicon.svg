@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="24" x2="64" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded background -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Radiator grid lines (horizontal) -->
+  <line x1="16" y1="20" x2="48" y2="20" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="28" x2="48" y2="28" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="36" x2="48" y2="36" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="44" x2="48" y2="44" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Radiator grid lines (vertical) -->
+  <line x1="20" y1="16" x2="20" y2="48" stroke="url(#wave)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <line x1="28" y1="16" x2="28" y2="48" stroke="url(#wave)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <line x1="36" y1="16" x2="36" y2="48" stroke="url(#wave)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <line x1="44" y1="16" x2="44" y2="48" stroke="url(#wave)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Fan blades (stylised) -->
+  <circle cx="32" cy="32" r="6" fill="none" stroke="white" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="32" cy="32" r="2" fill="white" opacity="0.9"/>
+  <!-- Temperature indicator arrow -->
+  <path d="M14 52 L32 54 L50 52" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8"/>
+</svg>
